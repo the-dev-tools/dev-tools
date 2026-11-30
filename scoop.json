@@ -3,59 +3,59 @@
         {
             "Name": "main",
             "Source": "https://github.com/ScoopInstaller/Main.git",
-            "Updated": "2026-03-01T20:30:21+00:00",
-            "Manifests": 1449
+            "Updated": "2026-11-30T04:29:29+00:00",
+            "Manifests": 1730
         }
     ],
     "apps": [
         {
-            "Info": "",
             "Name": "7zip",
-            "Updated": "2026-03-02T00:11:42.5461877+00:00",
+            "Version": "26.06",
             "Source": "main",
-            "Version": "26.00"
+            "Updated": "2026-11-30T05:14:23.017879+00:00",
+            "Info": ""
         },
         {
-            "Info": "",
             "Name": "gcc",
-            "Updated": "2026-03-02T00:11:55.5410061+00:00",
+            "Version": "15.2.0",
             "Source": "main",
-            "Version": "15.2.0"
+            "Updated": "2026-11-30T05:14:36.320445+00:00",
+            "Info": ""
         },
         {
-            "Info": "",
             "Name": "go",
-            "Updated": "2026-03-02T00:12:48.7592051+00:00",
+            "Version": "1.27.4",
             "Source": "main",
-            "Version": "1.26.0"
+            "Updated": "2026-11-30T05:15:29.4665288+00:00",
+            "Info": ""
         },
         {
-            "Info": "",
             "Name": "jq",
-            "Updated": "2026-03-02T00:12:49.0700649+00:00",
+            "Version": "1.8.2",
             "Source": "main",
-            "Version": "1.8.1"
+            "Updated": "2026-11-30T05:15:29.872159+00:00",
+            "Info": ""
         },
         {
-            "Info": "",
             "Name": "mingw",
-            "Updated": "2026-03-02T00:13:39.1655567+00:00",
+            "Version": "16.2.0-rt_v14-rev1",
             "Source": "main",
-            "Version": "15.2.0-rt_v13-rev1"
+            "Updated": "2026-11-30T05:16:21.7334464+00:00",
+            "Info": ""
         },
         {
-            "Info": "",
             "Name": "nodejs",
-            "Updated": "2026-03-02T00:13:47.8899354+00:00",
+            "Version": "26.13.1",
             "Source": "main",
-            "Version": "25.7.0"
+            "Updated": "2026-11-30T05:16:32.3392316+00:00",
+            "Info": ""
         },
         {
-            "Info": "",
             "Name": "task",
-            "Updated": "2026-03-02T00:13:49.2456734+00:00",
+            "Version": "3.54.0",
             "Source": "main",
-            "Version": "3.48.0"
+            "Updated": "2026-11-30T05:16:33.2187511+00:00",
+            "Info": ""
         }
     ]
 }
